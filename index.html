@@ -3,10 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
-    <!-- Bootstrap Link -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>JS4 - Number Games</title>
 
     <!-- Font Links -->
      
@@ -21,15 +18,57 @@
 </head>
 
 <body>
-    
 
+    <div class="container">
+        <h1>JavaScript Exercises: Loops, Arrays, and Math</h1>
+        
+        <div class="exercises">
+            <!-- Exercise 1: Guess the Number -->
+            <div class="exercise-card">
+                <h2>Exercise 1: Guess the Number</h2>
+                <p>Guess a random number between 1 and 10!</p>
+                
+                <div class="input-group">
+                    <label for="guessInput">Your Guess:</label>
+                    <input type="number" id="guessInput" min="1" max="10" placeholder="Enter a number (1-10)">
+                </div>
+                
+                <button onclick="makeGuess()">Submit Guess</button>
+                <button onclick="startNewGame()" style="margin-top: 10px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">New Game</button>
+                
+                <div class="game-feedback" id="gameFeedback"></div>
+                <div class="result" id="gameResult"></div>
+            </div>
 
+            <!-- Exercise 2: Generate Random Array -->
+            <div class="exercise-card">
+                <h2>Exercise 2: Random Array Generator</h2>
+                <p>Generate an array of random numbers between 1 and 100.</p>
+                
+                <div class="input-group">
+                    <label for="arrayLength">Array Length:</label>
+                    <input type="number" id="arrayLength" min="1" max="100" placeholder="Enter array length" value="10">
+                </div>
+                
+                <button onclick="generateArray()">Generate Array</button>
+                
+                <div class="result" id="arrayResult"></div>
+                <div class="array-display" id="arrayDisplay"></div>
+            </div>
 
+            <!-- Exercise 3: Sum Even Numbers -->
+            <div class="exercise-card">
+                <h2>Exercise 3: Sum of Even Numbers</h2>
+                <p>Calculate the sum of even numbers in the generated array.</p>
+                
+                <button onclick="calculateSum()">Calculate Even Sum</button>
+                
+                <div class="result" id="sumResult"></div>
+                <div class="array-display" id="sumArrayDisplay"></div>
+            </div>
+        </div>
+    </div>
 
-
-
-    <!-- JS Deliver Link (Bootstrap) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
     <!-- JS Script Links -->
     <script src="/Scripts/index.js"></script>
